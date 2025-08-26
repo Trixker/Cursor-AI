@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tiny Tales — Cute Stationery</title>
+  <meta name="description" content="Tiny Tales — cute stationery and desk goodies." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/workspace/css/theme.css" />
+  <link rel="stylesheet" href="/workspace/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/workspace/index.html" aria-label="Tiny Tales home">
+      <span class="brand-badge">Tiny Tales</span>
+    </a>
+
+    <nav class="main-nav" aria-label="Primary">
+      <a href="#products">Shop</a>
+      <a href="#new">New</a>
+      <a href="#about">About</a>
+    </nav>
+
+    <button class="cart-button" id="cart-button" aria-haspopup="dialog" aria-controls="cart-drawer">
+      <span class="cart-emoji" aria-hidden="true">🧺</span>
+      <span>Cart</span>
+      <span class="cart-count" data-cart-count>0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-card">
+        <div class="hero-logo" aria-hidden="true">Tiny Tales</div>
+        <h1>Cute stationery for tiny stories</h1>
+        <p>Notebooks, pens, stickers, and desk delights inspired by your daily tales.</p>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="#products">Shop now</a>
+          <a class="btn btn-ghost" href="/workspace/checkout.html">Checkout</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="products-section" aria-label="Featured products">
+      <h2>Featured goodies</h2>
+      <div class="product-grid" data-products></div>
+    </section>
+
+    <section id="about" class="about-section">
+      <div class="about-card">
+        <h2>About Tiny Tales</h2>
+        <p>We craft friendly stationery that makes it easy to jot, doodle, and dream. Thoughtful designs, soft colors, and quality materials — all wrapped in a cozy brand you can love.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Tiny Tales · All rights reserved</p>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div class="cart-overlay" id="cart-overlay" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title" aria-hidden="true">
+    <header class="cart-header">
+      <h2 id="cart-title">Your cart</h2>
+      <button class="icon-button" id="cart-close" aria-label="Close cart">✕</button>
+    </header>
+    <div class="cart-items" data-cart-items></div>
+    <footer class="cart-footer">
+      <div class="cart-summary">
+        <span>Subtotal</span>
+        <strong data-cart-subtotal>$0.00</strong>
+      </div>
+      <a class="btn btn-accent cart-checkout" href="/workspace/checkout.html">Go to checkout</a>
+    </footer>
+  </aside>
+
+  <script src="/workspace/js/products.js"></script>
+  <script src="/workspace/js/cart.js"></script>
+  <script src="/workspace/js/ui.js"></script>
+</body>
+</html>

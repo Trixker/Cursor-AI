@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Checkout — Tiny Tales</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/workspace/css/theme.css" />
+  <link rel="stylesheet" href="/workspace/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/workspace/index.html" aria-label="Tiny Tales home">
+      <span class="brand-badge">Tiny Tales</span>
+    </a>
+    <div></div>
+    <a class="cart-button" href="/workspace/index.html">← Continue shopping</a>
+  </header>
+
+  <main class="checkout">
+    <section class="co-card">
+      <h1>Checkout</h1>
+      <form id="checkout-form" class="co-grid">
+        <div class="row">
+          <div>
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required />
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required />
+          </div>
+        </div>
+        <div>
+          <label for="address">Address</label>
+          <textarea id="address" name="address" autocomplete="street-address" required></textarea>
+        </div>
+        <div class="row">
+          <div>
+            <label for="city">City</label>
+            <input id="city" name="city" type="text" />
+          </div>
+          <div>
+            <label for="zip">ZIP</label>
+            <input id="zip" name="zip" type="text" />
+          </div>
+        </div>
+        <div class="row">
+          <div>
+            <label for="card">Card number</label>
+            <input id="card" name="card" type="text" inputmode="numeric" placeholder="4242 4242 4242 4242" />
+          </div>
+          <div>
+            <label for="exp">Expiry</label>
+            <input id="exp" name="exp" type="text" placeholder="MM/YY" />
+          </div>
+        </div>
+        <button class="btn btn-accent" type="submit">Place order</button>
+      </form>
+    </section>
+
+    <aside class="co-card">
+      <h2>Order summary</h2>
+      <div data-checkout-summary></div>
+      <div class="co-totals">
+        <div class="row"><span>Subtotal</span><strong data-co-subtotal>$0.00</strong></div>
+        <div class="row"><span>Shipping</span><strong data-co-shipping>$0.00</strong></div>
+        <div class="row"><span>Total</span><strong data-co-total>$0.00</strong></div>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Tiny Tales · All rights reserved</p>
+  </footer>
+
+  <script src="/workspace/js/products.js"></script>
+  <script src="/workspace/js/cart.js"></script>
+  <script src="/workspace/js/ui.js"></script>
+</body>
+</html>
